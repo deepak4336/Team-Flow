@@ -1,0 +1,14 @@
+{
+  "name": "internal-ticketing-system",
+  "version": "1.0.0",
+  "description": "Centralized internal ticketing system for a single organization.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate:sqlite-to-supabase": "node scripts/migrate-sqlite-to-supabase.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.20.0"
+  }
+}
